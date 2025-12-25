@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.receipt-box {
+    width: 600px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 25px;
+    border: 2px solid #000;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+hr {
+    margin: 15px 0;
+}
+
+select {
+    width: 200px;
+    padding: 5px;
+}
+
+.paid-status {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.signature img {
+    width: 150px;
+    margin-top: 10px;
+}
+
+.refund {
+    font-size: 14px;
+    color: #333;
+}
+
+.thankyou {
+    text-align: center;
+    color: #0a5;
+}
